@@ -1,0 +1,56 @@
+<img src="assets/banner.svg" alt="Hemant Sharma. Mobile engineer, AI-first builder, Dubai." width="100%">
+
+<p align="center">
+<a href="https://desertdevs.ae"><img alt="Desert Devs" src="https://img.shields.io/badge/Desert_Devs-desertdevs.ae-C2543F?style=for-the-badge"></a>
+<img alt="Dubai, UAE" src="https://img.shields.io/badge/Dubai-UAE-3A2160?style=for-the-badge">
+</p>
+
+### Hi, I'm Hemant 👋
+
+I lead Android engineering by day and ship my own apps and games by night. Ten years in, mobile is home; these days most of what I build has AI somewhere in it, or in how it gets made.
+
+- 💼 **Technology Lead Engineer** at Synechron, Dubai, working in Android and Kotlin on banking apps
+- 🏜️ **Founder of [Desert Devs](https://desertdevs.ae)**, a UAE community for builders, hackers and indie developers
+- 🏆 Synechron **STAR Award** (2025) and **SURPASS Award** winner
+
+## 🎮 Play something
+
+School games every 90s Indian kid knows, rebuilt for the browser. Tap one to play.
+
+<table><tr>
+<td width="20%" align="center"><a href="https://book-cricket-06317.web.app"><img src="assets/book-cricket.png" alt="Book Cricket"></a><br><b>Book Cricket</b></td>
+<td width="20%" align="center"><a href="https://hand-cricket-05275.web.app"><img src="assets/hand-cricket.png" alt="Hand Cricket"></a><br><b>Hand Cricket</b></td>
+<td width="20%" align="center"><a href="https://npat-nostalgia.web.app"><img src="assets/npat.png" alt="Name Place Animal Thing"></a><br><b>Name Place Animal Thing</b></td>
+<td width="20%" align="center"><a href="https://dhappa-16parchi.web.app"><img src="assets/dhappa.png" alt="Dhappa"></a><br><b>Dhappa</b></td>
+<td width="20%" align="center"><a href="https://rmcs-game-22737.web.app"><img src="assets/raja-mantri-chor-sipahi.png" alt="Raja Mantri Chor Sipahi"></a><br><b>Raja Mantri Chor Sipahi</b></td>
+</tr></table>
+
+## 📱 Apps I've built
+
+| App | What it does | Built with |
+|---|---|---|
+| **StepBattle** | Turns your daily steps into battles with friends | React Native, Firebase |
+| **Nakshatra** | AI numerology and palm reading | Flutter, Firebase, Claude |
+| **Ekagra** | A YouTube player that only plays channels you allow | React Native, RevenueCat |
+| **Pick It** | Post two options, let people vote | Flutter, Riverpod, Firebase |
+| **Chakravyuh** | Action roguelite through seven rings of warriors | Flutter, Flame |
+
+## 🧰 Toolbox
+
+**Mobile**<br>
+<img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+
+**Backend and web**<br>
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/RevenueCat-F2545B?style=for-the-badge&logo=revenuecat&logoColor=white" alt="RevenueCat">
+
+**AI and testing**<br>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright"> <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium">
+
+## 🛤️ The road so far
+
+| | Role | Where |
+|---|---|---|
+| **Now** | Technology Lead Engineer | Synechron, Dubai |
+| **2021–2023** | Sr. Software Engineer | Siemens Technology |
+| **2019–2021** | Software Engineer | Samsung R&D, via Tech Mahindra |
+| **2016–2019** | Software Engineer | SynapseIndia |
