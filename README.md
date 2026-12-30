@@ -15,6 +15,22 @@ I lead Android engineering by day and ship my own apps and games by night. Ten y
 
 ## 🎮 Play something
 
+My production games on Google Play, under Desert Devs. Tap a screenshot to install.
+
+<table>
+<tr>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.shootthedark"><img src="assets/shoot-the-dark.png" alt="Shoot the Dark" width="140"></a><br><b>Shoot the Dark</b></td>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.liwalegends"><img src="assets/liwa-legends.png" alt="Liwa Legends" width="140"></a><br><b>Liwa Legends</b></td>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.dontwakepapa"><img src="assets/dont-wake-papa.png" alt="Don't Wake Papa" width="140"></a><br><b>Don't Wake Papa</b></td>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.duckdebug"><img src="assets/duck-debug.png" alt="Duck Debug" width="140"></a><br><b>Duck Debug</b></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.bugbash"><img src="assets/bug-bash.png" alt="Bug Bash" width="140"></a><br><b>Bug Bash</b></td>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.drawitblind"><img src="assets/draw-it-blind.png" alt="Draw It Blind" width="140"></a><br><b>Draw It Blind</b></td>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.porepatrol"><img src="assets/pore-patrol.png" alt="Pore Patrol" width="140"></a><br><b>Pore Patrol</b></td>
+</tr>
+</table>
+
 School games every 90s Indian kid knows, rebuilt for the browser. Tap one to play.
 
 <table><tr>
@@ -27,13 +43,23 @@ School games every 90s Indian kid knows, rebuilt for the browser. Tap one to pla
 
 ## 📱 Apps I've built
 
+Live on Google Play:
+
+<table><tr>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=com.stepbattle.app"><img src="assets/stepbattle.png" alt="StepBattle" width="140"></a><br><b>StepBattle</b></td>
+<td width="25%" align="center"><a href="https://play.google.com/store/apps/details?id=ae.desertdevs.arrowlens"><img src="assets/arrow-lens.png" alt="Arrow Lens" width="140"></a><br><b>Arrow Lens</b></td>
+</tr></table>
+
 | App | What it does | Built with |
 |---|---|---|
-| **StepBattle** | Turns your daily steps into battles with friends | React Native, Firebase |
+| **[StepBattle](https://play.google.com/store/apps/details?id=com.stepbattle.app)** | Step-based battles. Challenge friends, join squads, climb the leaderboard | React Native, Firebase |
+| **[Arrow Lens: Puzzle Solver](https://play.google.com/store/apps/details?id=ae.desertdevs.arrowlens)** | Point your camera at an arrow puzzle. It reads the board and shows you the way out | Android |
 | **Nakshatra** | AI numerology and palm reading | Flutter, Firebase, Claude |
 | **Ekagra** | A YouTube player that only plays channels you allow | React Native, RevenueCat |
 | **Pick It** | Post two options, let people vote | Flutter, Riverpod, Firebase |
 | **Chakravyuh** | Action roguelite through seven rings of warriors | Flutter, Flame |
+
+Production games on the store: [Shoot the Dark](https://play.google.com/store/apps/details?id=ae.desertdevs.shootthedark) · [Liwa Legends](https://play.google.com/store/apps/details?id=ae.desertdevs.liwalegends) · [Don't Wake Papa](https://play.google.com/store/apps/details?id=ae.desertdevs.dontwakepapa) · [Duck Debug](https://play.google.com/store/apps/details?id=ae.desertdevs.duckdebug) · [Bug Bash](https://play.google.com/store/apps/details?id=ae.desertdevs.bugbash) · [Draw It Blind](https://play.google.com/store/apps/details?id=ae.desertdevs.drawitblind) · [Pore Patrol](https://play.google.com/store/apps/details?id=ae.desertdevs.porepatrol)
 
 ## 🧰 Toolbox
 
