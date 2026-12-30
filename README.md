@@ -52,6 +52,8 @@ School games every 90s Indian kid knows, rebuilt for the browser. Tap one to pla
 <td width="20%" align="center"><a href="https://npat-nostalgia.web.app"><img src="assets/npat.png" alt="Name Place Animal Thing"></a><br><b>Name Place Animal Thing</b></td>
 <td width="20%" align="center"><a href="https://dhappa-16parchi.web.app"><img src="assets/dhappa.png" alt="Dhappa"></a><br><b>Dhappa</b></td>
 <td width="20%" align="center"><a href="https://rmcs-game-22737.web.app"><img src="assets/raja-mantri-chor-sipahi.png" alt="Raja Mantri Chor Sipahi"></a><br><b>Raja Mantri Chor Sipahi</b></td>
+</tr><tr>
+<td width="20%" align="center"><a href="https://arrow-duel-game.web.app/"><img src="assets/arrow-duel.jpg" alt="Arrow Duel"></a><br><b>Arrow Duel</b></td>
 </tr></table>
 
 ## 📱 Apps I've built
