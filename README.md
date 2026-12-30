@@ -31,6 +31,19 @@ My production games on Google Play, under Desert Devs. Tap a screenshot to insta
 </tr>
 </table>
 
+Coming soon — in internal testing / review on Google Play:
+
+<table>
+<tr>
+<td width="25%" align="center"><img src="assets/khallas.jpg" alt="Khallas: Car Combat Race" width="140"><br><b>Khallas</b><br>Car Combat Race</td>
+<td width="25%" align="center"><img src="assets/yalla-parcel.jpg" alt="Yalla Parcel: Scooter Race" width="140"><br><b>Yalla Parcel</b><br>Scooter Race</td>
+<td width="25%" align="center"><img src="assets/yuddh.jpg" alt="Yuddh: 3D Legends Fight" width="200"><br><b>Yuddh</b><br>3D Legends Fight</td>
+<td width="25%" align="center"><img src="assets/kurukshetra.jpg" alt="Kurukshetra: 3D War Epic" width="200"><br><b>Kurukshetra</b><br>3D War Epic</td>
+</tr>
+</table>
+
+Also in the works: **Ultimus: Gladiator Arena**.
+
 School games every 90s Indian kid knows, rebuilt for the browser. Tap one to play.
 
 <table><tr>
@@ -54,7 +67,7 @@ Live on Google Play:
 |---|---|---|
 | **[StepBattle](https://play.google.com/store/apps/details?id=com.stepbattle.app)** | Step-based battles. Challenge friends, join squads, climb the leaderboard | React Native, Firebase |
 | **[Arrow Lens: Puzzle Solver](https://play.google.com/store/apps/details?id=ae.desertdevs.arrowlens)** | Point your camera at an arrow puzzle. It reads the board and shows you the way out | Android |
-| **Nakshatra** | AI numerology and palm reading | Flutter, Firebase, Claude |
+| **[Sanatn](https://sanatn.com/)** | Vedic astrology, palmistry and numerology | Web, Firebase |
 | **Ekagra** | A YouTube player that only plays channels you allow | React Native, RevenueCat |
 | **Pick It** | Post two options, let people vote | Flutter, Riverpod, Firebase |
 | **Chakravyuh** | Action roguelite through seven rings of warriors | Flutter, Flame |
@@ -78,5 +91,5 @@ Production games on the store: [Shoot the Dark](https://play.google.com/store/ap
 |---|---|---|
 | **Now** | Technology Lead Engineer | Synechron, Dubai |
 | **2021–2023** | Sr. Software Engineer | Siemens Technology |
-| **2019–2021** | Software Engineer | Samsung R&D, via Tech Mahindra |
+| **2019–2021** | Software Engineer | Samsung R&D |
 | **2016–2019** | Software Engineer | SynapseIndia |
